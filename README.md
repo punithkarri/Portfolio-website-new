@@ -1,42 +1,78 @@
-# Karri Punith - AI/ML Engineer & Full Stack Developer Portfolio
+<div align="center">
 
-Welcome to the source code for my personal portfolio website! This project showcases my skills, experience, and projects in AI/ML engineering and Full Stack development.
+# 🌐 Karri Punith — Developer Portfolio
 
-## 🌐 Live Website
-Check out the deployed version of my portfolio here: **[https://karri-punith.vercel.app/](https://karri-punith.vercel.app/)**
+### *AI/ML Engineer & Full Stack Developer Portfolio Website*
 
-## 🚀 About the Project
-This portfolio is built with HTML, CSS, and JavaScript, focusing on a clean, modern, and dark-themed UI. It features:
-- **Bento Grid Layout**: A modern approach to structuring content, especially in the Hero and About sections.
-- **Interactive Elements**: Custom cursor glow, smooth scrolling, and scroll-triggered animations.
-- **Custom AI Chatbot Assistant**: An interactive chatbot integrated into the UI.
-- **Responsive Design**: fully functional on desktop and mobile devices.
+[![Live Site](https://img.shields.io/badge/🌐%20Live%20Site-karri--punith.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://karri-punith.vercel.app/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![CI](https://img.shields.io/github/actions/workflow/status/punithkarri/karri-punith-portfolio/ci.yml?style=for-the-badge&label=CI)](https://github.com/punithkarri/karri-punith-portfolio/actions)
 
-## 🛠️ Tech Stack
-- **HTML5**: Semantic structure
-- **CSS3**: Custom variables, Grid/Flexbox layouts, Animations
-- **Vanilla JavaScript**: DOM manipulation, Chatbot logic, UI interactions
-- **FontAwesome**: Icons
-- **Google Fonts**: Inter & Space Grotesk
+> Personal engineering portfolio showcasing production AI/ML systems, full-stack web applications, technical certifications, and interactive UI polish — deployed on Vercel.
 
-## 📂 Project Structure
-- `index.html` - The main structure of the webpage.
-- `style.css` - All styling including layout, colors, typography, and animations.
-- `script.js` - Interactions, scroll animations, and chatbot functionality.
-- `assets/` - Images, certificates, and media assets used in the site.
-
-## 💡 Key Sections
-- **Hero / Bento Grid**: Introduction, roles, and quick links.
-- **About / Tech Stack**: Detailed background and skills showcase.
-- **Work (Portfolio)**: Real-world projects like *Freshin10*, *Library Tracker*, and *Crop Disease Detection*.
-- **Experience & Education**: Timeline of internships, training, and education.
-- **Certifications**: Masonry grid of various certificates earned.
-- **Contact**: Let's connect! Email, LinkedIn, GitHub, and a contact form.
-
-## 🤝 Let's Connect
-- **LinkedIn**: [linkedin.com/in/karripunith](https://www.linkedin.com/in/karripunith/)
-- **GitHub**: [github.com/punithkarri](https://github.com/punithkarri)
-- **Email**: [royalpunith778@gmail.com](mailto:royalpunith778@gmail.com)
+</div>
 
 ---
-*Designed and built by Karri Punith*
+
+## 📌 Overview
+
+This repository powers **[karri-punith.vercel.app](https://karri-punith.vercel.app/)**, a responsive single-page developer portfolio built with semantic HTML5, modern CSS3, and modular vanilla JavaScript. It highlights flagship engineering work including live interactive links to deployed demos and GitHub repositories.
+
+---
+
+## 📸 Live Preview
+
+![Karri Punith Portfolio Preview](docs/screenshots/portfolio-home.png)
+
+*Live site verified at `https://karri-punith.vercel.app/`.*
+
+---
+
+## ✨ Featured Projects Highlighted
+
+- **[HawkEye — AI Surveillance System](https://github.com/punithkarri/AI-Surveillance-System)** · [Live Demo](https://karripunith-ai-surveillance-system.hf.space/) — Real-time YOLOv8 surveillance with threat scoring, WebRTC TURN relay, and reporting.
+- **[MediMind — AI Medical QA Assistant](https://github.com/punithkarri/MediMind-medical-QA-system)** · [Live Demo](https://medimind-nu.vercel.app/) — Two-stage BERT + Flan-T5 medical QA frontend connected to a hosted 16K+ passage index.
+- **[Freshin10](https://freshin10.com/)** — Full-stack commerce platform.
+- **[Crop Disease Prediction App](https://github.com/punithkarri/crop-disease-prediction-app)** — Leaf diagnostic API + environmental disease risk simulator.
+
+---
+
+## 📁 Project Structure
+
+```text
+karri-punith-portfolio/
+├── .github/workflows/ci.yml              # Automated JS syntax & local asset link check
+├── index.html                            # Main portfolio markup & featured projects
+├── style.css                             # Theme styles, responsive layout & card animations
+├── script.js                             # Interactive UI behavior & theme toggle
+├── assets/                               # Optimized project previews & verified certificates
+└── docs/screenshots/portfolio-home.png   # Verified live site screenshot
+```
+
+---
+
+## ⚙️ Running Locally & Verification
+
+Serve locally with any static HTTP server:
+
+```bash
+git clone https://github.com/punithkarri/karri-punith-portfolio.git
+cd karri-punith-portfolio
+python -m http.server 8080
+```
+
+Run JavaScript syntax validation:
+```bash
+node --check script.js
+```
+
+---
+
+## 👤 Author
+
+**Karri Punith**
+- GitHub: [@punithkarri](https://github.com/punithkarri)
+- Live Portfolio: [karri-punith.vercel.app](https://karri-punith.vercel.app/)
+- LinkedIn: [linkedin.com/in/karripunith](https://www.linkedin.com/in/karripunith/)
